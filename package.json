@@ -16,7 +16,7 @@
     "format": "prettier --write ."
   },
   "devDependencies": {
-    "@playwright/test": "1.66.0",
+    "@playwright/test": "1.66.1",
     "prettier": "3.10.2"
   }
 }
